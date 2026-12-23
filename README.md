@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Abdelrahman El-Kilany 👋
 
-<!--
-**abdelrahman-elkilany/abdelrahman-elkilany** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst student (BIS, 3rd year) in Mansoura, Egypt.
 
-Here are some ideas to get you started:
+## What I work with
+Power BI · DAX · SQL Server · Power Query · Python · Excel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- [NY Hospital Discharges Dashboard](https://github.com/abdelrahman-elkilany/ny-hospital-discharges-dashboard)
+- [E-commerce Sales Dashboard](https://github.com/abdelrahman-elkilany/ecommerce-sales-dashboard)
+- [European Football Players Analysis](https://github.com/abdelrahman-elkilany/european-football-players-analysis)
+
+## Connect with me
+- [LinkedIn](https://www.linkedin.com/in/abdulrahman-elkilany-419584442)
+- [Portfolio](https://abdo-portfolio-a9608.web.app/)
