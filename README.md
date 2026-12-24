@@ -1,6 +1,6 @@
 # Hi, I'm Abdelrahman El-Kilany 👋
 
-Data Analyst student (BIS, 3rd year) in Mansoura, Egypt.
+Data Analyst | BIS (3rd year) in Mansoura, Egypt.
 
 ## What I work with
 Power BI · DAX · SQL Server · Power Query · Python · Excel
